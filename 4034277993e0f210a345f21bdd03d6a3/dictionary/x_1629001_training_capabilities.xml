@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="93746f7993e0f210a345f21bdd03d6db" label="Capabilities" max_length="40" name="x_1629001_training_capabilities" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element choice="1" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="-- New choice --" value="-- New choice --"/>
+                <element inactive_on_update="false" label="Full-Stack" sequence="0" value="Full-Stack"/>
+                <element inactive_on_update="false" label="Full Stack" value="Full Stack"/>
+                <element inactive_on_update="false" label="COTS" value="cots"/>
+            </choice>
+        </element>
+        <element label="Deliveries" max_length="32" name="deliveries" reference="x_1629001_training_delivery" type="reference"/>
+        <index name="index">
+            <element name="deliveries"/>
+        </index>
+    </element>
+</database>

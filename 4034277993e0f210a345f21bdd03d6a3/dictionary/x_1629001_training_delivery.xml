@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9eaaabb19324f210a345f21bdd03d697" label="Delivery" max_length="40" name="x_1629001_training_delivery" type="collection">
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element display="true" label="Capabilities" max_length="32" name="capabilities" reference="x_1629001_training_capabilities" type="reference"/>
+        <element label="Assigned Trainer" max_length="32" name="assigned_trainer" reference="sys_user" reference_qual="javascript:'roles=x_1629001_training.trainer^ORroles=admin'" type="reference" use_reference_qualifier="advanced"/>
+        <index name="index">
+            <element name="assigned_trainer"/>
+        </index>
+        <index name="index2">
+            <element name="capabilities"/>
+        </index>
+    </element>
+</database>
